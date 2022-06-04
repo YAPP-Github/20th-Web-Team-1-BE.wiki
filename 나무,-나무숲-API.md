@@ -1,6 +1,7 @@
 ### 나무숲
 ```http
-GET /api/users/{userId}/forest(?page=0)
+-- GET /api/users/{userId}/forest(?page=0) -- 수정
+GET /api/forest(?page=0)
 ```
 
 응답
@@ -16,7 +17,8 @@ GET /api/users/{userId}/forest(?page=0)
 
 ### 나무
 ```http
-GET /api/users/{userId}/forest/{treeId}
+--GET /api/users/{userId}/forest/{treeId}--수정
+GET /api/forest/{treeId}
 ```
 - 성공 200
   - TreeResponseDto
