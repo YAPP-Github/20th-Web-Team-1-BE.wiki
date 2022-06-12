@@ -52,3 +52,49 @@ GET /api/forest/{treeId}
 - 실패 404
   - 존재하지 않는 treeId (prev,next 에러처리도 한번에 가능)
   - 존재하지 않는 userId
+
+
+### 나무 추가
+```http
+POST /api/forest
+```
+Request
+```
+{
+  "fruitType": "APPLE",
+  "name": "string"
+}
+```
+
+- 성공 200
+  - ```
+    {
+      "msg": "string",
+      "result": "성공"
+    }
+    ```
+- 실패 404
+  - 존재하지 않는 userId
+
+### 나무 편집
+```http
+PUT /api/forest/{treeId}
+```
+Request
+```
+{
+  "fruitType": "APPLE",
+  "name": "string"
+}
+```
+
+- 성공 200
+  - ```
+    {
+      "msg": "string",
+      "result": "성공"
+    }
+    ```
+- 실패 404
+  - 존재하지 않는 userId
+  - 존재하지 않는 treeId
