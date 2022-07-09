@@ -3,7 +3,7 @@ Welcome to the 20th-Web-Team-1-BE wiki!
 
 # 배포 로그
 
-## 3차
+## 3차 [3차스프린트](https://github.com/YAPP-Github/20th-Web-Team-1-BE/milestone/3)
 ### 기간 
 2022.06.26 (월) ~ 2022.07.04 (월)
 
@@ -20,7 +20,7 @@ Welcome to the 20th-Web-Team-1-BE wiki!
  수정|  알림나무 url `/api/notice`->`/api/notices`로 변경 |`GET /api/notices` `GET /api/notices/batch`  | #49   | 강지수 
  수정|  알림나무 조회 파라미터 userId ->  X (헤더 토큰에서 로그인유저 정보얻어 사용하도록 변경) |`GET /api/notices`   | #49   | 강지수 
 
-## 4차
+## 4차 [4차스프린트](https://github.com/YAPP-Github/20th-Web-Team-1-BE/milestone/4)
 ### 기간 
 2022.07.05 (화) ~ 2022.07.09 (토)
 
